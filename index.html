@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoho item naming memo</title>
+<meta name="claude:search" content="A simple Taglish guide for naming items in the Zoho Books item master. It explains the five-part name formula in plain words, with a glossary, rule cards showing wrong and right names, a unit picker, a yes-or-no guide for item type, real before-and-after examples, a step-by-step name builder and checker, a cheat sheet, and a 20-question exam shown one question at a time. Clean white training handout with ultramarine accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday training handout for warehouse and station staff: plain, friendly, exact
+   IDEA the printed bin tag whose label is split into five named fields
+   PICTURE the anatomy of one item name, each part a coloured block with the question it answers
+   COLOUR white, ink #14110f, ultramarine #1d2bd8 in tints per part, red only for mistakes
+   TYPE Spectral 500 for titles + Inter for text
+   LAYOUT title and three-step path on top, the name anatomy full width, then one topic per band */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#555a68,#a3a7b8);--line:light-dark(#dcdee6,#2a2d42);--u:light-dark(#1d2bd8,#8790ff);--soft:light-dark(#eef0fd,#161a36);--bad:light-dark(#c8102e,#ff6b7f);--badsoft:light-dark(#fdecef,#2c1219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:10px}
+h3{font-size:22px;margin:0 0 8px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--u)}
+.band{padding:clamp(32px,4.5vw,60px) max(5vw,16px)}
+.alt{background:var(--soft)}
+.wrap{max-width:1120px;margin:0 auto}
+.sub{font-size:18px;color:var(--mute);margin-bottom:22px}
+.scroll{overflow-x:auto}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;overflow-wrap:anywhere}
+code{background:var(--soft);padding:1px 6px;border-radius:4px}
+.alt code{background:var(--bg)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+.no{color:var(--bad)}.ok{color:var(--u)}
+.tip{border-left:4px solid var(--u);background:var(--soft);padding:14px 18px;border-radius:0 8px 8px 0;margin:16px 0;max-width:68ch}
+.alt .tip{background:var(--bg)}
+.tip.red{border-color:var(--bad);background:var(--badsoft)}
+button{font:600 16px Inter,sans-serif;min-height:46px;padding:0 18px;border-radius:8px;border:1.5px solid var(--u);background:var(--bg);color:var(--u);cursor:pointer}
+button:hover{background:var(--soft)}
+button:focus-visible,a:focus-visible{outline:3px solid color-mix(in srgb,var(--u) 40%,transparent);outline-offset:2px}
+button.pri{background:var(--u);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+input[type=text],input[type=search],select{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:48px}
+input:focus,select:focus{outline:3px solid color-mix(in srgb,var(--u) 30%,transparent);border-color:var(--u)}
+.hint{font-size:14px;color:var(--mute);margin-top:4px;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){body{font-size:16px}table{font-size:15px}th,td{padding:7px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.head{padding-bottom:28px}
+.memo{font-size:14px;color:var(--mute);margin-bottom:20px}
+.memo b{color:var(--ink);font-weight:600}
+h1{font-size:clamp(36px,5.2vw,54px);max-width:17ch;margin-bottom:12px}
+.lede{font-size:19px;max-width:60ch}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 0;padding:0;list-style:none;max-width:860px}
+.path a{display:block;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:14px 16px;height:100%}
+.path a:hover{border-color:var(--u)}
+.path b{display:block;color:var(--u);font-size:14px}
+.path span{font-weight:600}
+.path small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+@media(max-width:600px){.path{grid-template-columns:minmax(0,1fr)}}
+.nav{display:flex;gap:4px 20px;overflow-x:auto;padding:12px max(5vw,16px);border-block:1px solid var(--line);background:var(--bg);font-size:15px}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:6px 0}
+.nav a:hover{color:var(--u)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+</style>
+<header class="band head">
+ <div class="wrap">
+  <div class="memo"><b>MEMO</b> · Para sa Warehouse, Station Supervisors, Purchasing, Maintenance at Accounting · Mula sa Office of the Director</div>
+  <h1>Paano pangalanan nang tama ang item sa Zoho Books</h1>
+  <p class="lede">Isang simpleng gabay. Mga 10 minuto lang basahin. Kapag tama ang pangalan, <b>madaling hanapin ang item at tama ang bilang ng stock.</b></p>
+  <ol class="path">
+   <li><a href="#formula"><b>Hakbang 1</b><span>Basahin ang gabay</span><small>Formula, rules at halimbawa</small></a></li>
+   <li><a href="#builder"><b>Hakbang 2</b><span>Subukang gumawa ng pangalan</span><small>May tutulong sa iyo sa bawat parte</small></a></li>
+   <li><a href="#exam"><b>Hakbang 3</b><span>Sagutan ang exam</span><small>20 tanong, kailangan 16 na tama</small></a></li>
+  </ol>
+ </div>
+</header>
+<nav class="nav" aria-label="Mga seksyon">
+ <a href="#formula">Formula</a><a href="#salita">Mga salita</a><a href="#rules">8 Rules</a><a href="#unit">Unit</a><a href="#type">Item type</a><a href="#category">Category</a><a href="#noun">Hanapin ang noun</a><a href="#bago">Bagong item</a><a href="#halimbawa">Halimbawa</a><a href="#builder">Name builder</a><a href="#cheat">Cheat sheet</a><a href="#exam">Exam</a>
+</nav>
+
+<style>
+.anat{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.seg{flex:1 1 150px;display:flex;flex-direction:column;gap:10px}
+.chip{font:600 clamp(22px,3vw,30px)/1.1 Inter,sans-serif;padding:20px 18px;border-radius:8px;white-space:nowrap;animation:rise .5s ease both}
+.seg:nth-child(1) .chip{background:var(--u);color:#fff}
+.seg:nth-child(2) .chip{background:color-mix(in srgb,var(--u) 62%,var(--bg));color:#fff;animation-delay:.08s}
+.seg:nth-child(3) .chip{background:color-mix(in srgb,var(--u) 32%,var(--bg));animation-delay:.16s}
+.seg:nth-child(4) .chip{background:color-mix(in srgb,var(--u) 14%,var(--bg));animation-delay:.24s}
+.seg:nth-child(5) .chip{border:2px solid var(--u);animation-delay:.32s}
+.seg .q{font-weight:700;font-size:17px}
+.seg .n{font-size:13px;font-weight:600;color:var(--u)}
+.seg small{font-size:14px;color:var(--mute);line-height:1.4}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.need{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;margin-top:16px}
+.need span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:var(--u)}
+.need span+span::before{background:color-mix(in srgb,var(--u) 20%,var(--bg));border:1px solid var(--u)}
+.why3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.why3 b{display:block;font:500 34px/1 Spectral,serif;margin-bottom:6px}
+.why3 div{font-size:15px;color:var(--mute)}
+.why3 div strong{color:var(--ink)}
+@media(max-width:700px){.why3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="formula">
+ <div class="wrap">
+  <h2>Ang formula: limang tanong, sa ganitong pagkakasunod</h2>
+  <p class="sub">Sagutin ang bawat tanong, pagkatapos ay pagsamahin gamit ang <b>kuwit at isang space</b> <code>, </code></p>
+  <div class="anat" aria-label="Halimbawa: Tape, Electrical, 3/4 in, Black, Armak">
+   <div class="seg"><span class="chip">Tape,</span><span class="n">1 · NOUN</span><span class="q">Ano ito?</span><small>Ang pangunahing gamit. Galing sa approved list.</small></div>
+   <div class="seg"><span class="chip">Electrical,</span><span class="n">2 · MODIFIER</span><span class="q">Anong klase?</span><small>Masking ba? Electrical? Double-sided?</small></div>
+   <div class="seg"><span class="chip">3/4 in,</span><span class="n">3 · SIZE</span><span class="q">Gaano kalaki o kalakas?</span><small>Pulgada, watts, kilo, litro…</small></div>
+   <div class="seg"><span class="chip">Black,</span><span class="n">4 · VARIANT</span><span class="q">Anong kulay o material?</span><small>Black, stainless, orange…</small></div>
+   <div class="seg"><span class="chip">Armak</span><span class="n">5 · BRAND</span><span class="q">Sinong gumawa?</span><small>Laging nasa dulo.</small></div>
+  </div>
+  <div class="need"><span><b>Laging kailangan:</b> Noun at Modifier</span><span><b>Kung meron lang:</b> Size, Variant, Brand. Kapag wala, laktawan.</span></div>
+  <div class="why3">
+   <div><b>Bakit noun ang una?</b>Kapag nag-search ka ng <strong>"Tape"</strong>, lalabas lahat ng tape, kahit hindi mo alam ang brand.</div>
+   <div><b>3 sibuyas</b>May <strong>Onion Red, Onion-Red at Onion red</strong> sa system. Tatlong stock para sa iisang sibuyas. Mali ang bilang.</div>
+   <div><b>2" ≠ 2'</b><strong>2" ay 2 pulgada. 2' ay 2 talampakan.</strong> Isang tuldok lang ang pagitan, pero ibang pako ang dumating.</div>
+  </div>
+ </div>
+</section>
+
+<style>
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 36px}
+.gl div{padding:14px 0;border-bottom:1px solid var(--line)}
+.gl b{font-size:18px}
+.gl i{font-style:normal;color:var(--mute);font-size:14px;margin-left:6px}
+.gl p{margin:4px 0 0;font-size:16px}
+</style>
+<section class="band" id="salita">
+ <div class="wrap">
+  <h2>Mga salitang makikita mo, sa simpleng paliwanag</h2>
+  <div class="gl" id="glL"></div>
+ </div>
+</section>
+
+<style>
+.rc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card h3{font-family:Inter,sans-serif;font-weight:700;font-size:18px;letter-spacing:0;line-height:1.3}
+.card h3 span{color:var(--u);margin-right:6px}
+.card p{font-size:15px;color:var(--mute);margin:0 0 10px}
+.mt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 10px;font-size:15px;align-items:baseline}
+.mt .l{font-weight:700;font-size:13px}
+</style>
+<section class="band alt" id="rules">
+ <div class="wrap">
+  <h2>8 rules na dapat tandaan</h2>
+  <p class="sub">Bawat rule ay may halimbawa ng mali at tama.</p>
+  <div class="rc" id="rulesL"></div>
+  <div class="tip"><b>Mga pinaikling salita na pwede:</b> <span class="mono">in · ft · mm · cm · m · W · V · A · Hz · kg · g · L · mL · gal · thk · dia · galv · s/s</span><br>Kung wala sa listahan, <b>isulat nang buo.</b> Huwag gumawa ng sariling shortcut.</div>
+ </div>
+</section>
+
+<style>
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin:16px 0}
+.pair{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:16px}
+.pair b{font-family:ui-monospace,Menlo,monospace;font-size:18px;color:var(--u);white-space:nowrap}
+details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-top:12px}
+summary{font-weight:600;cursor:pointer;min-height:28px}
+</style>
+<section class="band" id="unit">
+ <div class="wrap">
+  <h2>Unit: paano binibilang ang item?</h2>
+  <p class="sub">Laging <b>maliit na letra</b> at <b>isahan</b> (walang "s" sa dulo). Hanapin ang tama sa ibaba:</p>
+  <div class="pairs" id="pairL"></div>
+  <div class="tip red"><b>Bawal na:</b> <span class="mono">pcs, PCS, pc/s, kilo, kgs, gals, liter, mtrs, sets, boxes, uni, tali, BTL, LMS</span>. Ang <code>lot</code> at <code>trip</code> ay para sa serbisyo lang, hindi sa gamit sa bodega.</div>
+  <details><summary>Buong listahan ng approved units</summary>
+   <div class="scroll"><table><thead><tr><th>Klase</th><th>Units</th></tr></thead><tbody id="uomT"></tbody></table></div>
+  </details>
+ </div>
+</section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+.flow .card b{display:block;font:500 26px/1.1 Spectral,serif;color:var(--u);margin:8px 0 6px}
+.flow .q{font-weight:700;font-size:17px}
+.flow .mono{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="type">
+ <div class="wrap">
+  <h2>Item type: sagutin ang tanong, malalaman mo na</h2>
+  <div class="flow">
+   <div class="card"><span class="q">Ilalagay ba sa bodega at bibilangin?</span><b>Oo → Stock</b><span class="mono">Tape, Electrical, 3/4 in, Black, Armak</span></div>
+   <div class="card"><span class="q">Binili pero diretso sa gagamit, hindi dumaan sa bodega?</span><b>Oo → Non-Stock</b><span class="mono">Sand, Washed · Cement, Ready-Mix, 4000 psi</span></div>
+   <div class="card"><span class="q">Trabaho o serbisyo, walang hawak na gamit?</span><b>Oo → Service</b><span class="mono">Mobilization Charge · Repair Service, Aircon Wall-Mounted</span></div>
+  </div>
+  <div class="tip">Kapag ginawang Stock ang serbisyo, magkakaroon ng "laman sa bodega" ang isang bagay na hindi naman nabibilang. Laging mali ang stock count.</div>
+ </div>
+</section>
+
+<style>
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cats ul{margin:0;padding:0;list-style:none;font-size:16px}
+.cats li{padding:7px 0;border-bottom:1px solid var(--line)}
+.cats h3{font-family:Inter,sans-serif;font-size:15px;font-weight:700;color:var(--u);letter-spacing:0}
+@media(max-width:760px){.cats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="category">
+ <div class="wrap">
+  <h2>Category: piliin ang pinakamalapit. Bawal ang blangko</h2>
+  <div class="cats" id="catL"></div>
+  <div class="tip red"><b>"Other"</b> ay pang-emergency lang. Kapag ginamit, mafa-flag ito at ire-review.</div>
+ </div>
+</section>
+
+<style>
+.nf{max-width:520px;margin:14px 0 16px}
+.nres{display:flex;flex-wrap:wrap;gap:8px}
+.nres span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;background:var(--bg)}
+.nres span small{color:var(--mute);margin-left:6px;font-size:12px}
+.nres span mark{background:color-mix(in srgb,var(--u) 25%,transparent);color:inherit;border-radius:2px}
+#nCount{font-size:14px;color:var(--mute);margin-bottom:10px}
+</style>
+<section class="band alt" id="noun">
+ <div class="wrap">
+  <h2>Hanapin ang approved noun</h2>
+  <p class="sub">Ang unang salita ng pangalan ay dapat galing dito. I-type ang hinahanap mo.</p>
+  <div class="nf"><label for="nq">Hanapin</label><input type="search" id="nq" placeholder="hal. tape, bulb, beef, pipe" autocomplete="off"></div>
+  <div id="nCount" aria-live="polite"></div>
+  <div class="nres" id="nres"></div>
+  <div class="tip">Walang lumabas? Baka iba ang tawag. Subukan ang mas pangkalahatang salita, o mag-file ng <a href="#bago">New Item Request</a>.</div>
+ </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.steps li{border-top:3px solid var(--u);padding-top:12px;font-size:16px}
+.steps b{display:block;font:500 21px/1.2 Spectral,serif;margin-bottom:6px}
+.steps .n{color:var(--u);font-weight:700;font-size:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+.skuline{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;font-size:16px;margin:10px 0}
+.skuline span{color:var(--mute)}
+</style>
+<section class="band" id="bago">
+ <div class="wrap">
+  <h2>Hindi mo makita ang item? Huwag gumawa agad ng bago</h2>
+  <p class="sub">Ang paggawa ng item dahil "hindi nahanap" ang dahilan ng 29 na doble ngayon.</p>
+  <ol class="steps">
+   <li><span class="n">Hakbang 1</span><b>I-search ang noun</b>Electrical tape? I-search ang <code>Tape</code>, hindi <code>Armak</code>.</li>
+   <li><span class="n">Hakbang 2</span><b>Tingnan ang katulad</b>Baka ibang brand o sukat lang. Basahin mabuti ang listahan.</li>
+   <li><span class="n">Hakbang 3</span><b>Mag-file ng request</b>Ipadala sa Purchasing o CMG Admin: panukalang pangalan, larawan, unit, item type, category, supplier at presyo.</li>
+   <li><span class="n">Hakbang 4</span><b>Purchasing ang gagawa</b>Sila ang maglalagay sa Zoho Books. Hindi ikaw.</li>
+  </ol>
+  <div class="tip" style="margin-top:26px;max-width:none">
+   <b>Tungkol sa SKU:</b> automatic itong galing sa Zoho Books. <b>Huwag gumawa, huwag baguhin, huwag i-type.</b> Piliin lang sa search.
+   <div class="skuline mono"><span>Buong Zoho ID</span><b>2306796000000219117</b><span>Sa screen at tag</span><b>SKU-00219117</b></div>
+   Huling 8 numero lang ang ipinapakita. Ito ang sasabihin mo sa radio o telepono.
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="halimbawa">
+ <div class="wrap">
+  <h2>Mga halimbawa mula sa totoong data natin</h2>
+  <p class="sub">Kaliwa ang dati (mali), kanan ang bago (tama).</p>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Dati</th><th>Bago</th><th>Unit</th><th>Item type</th></tr></thead>
+   <tbody id="exT"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<style>
+.tabs{display:inline-flex;border:1.5px solid var(--u);border-radius:10px;overflow:hidden;margin:6px 0 20px}
+.tabs button{border:0;border-radius:0;min-width:160px}
+.tabs button[aria-selected=true]{background:var(--u);color:#fff}
+.bld{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,40px);align-items:start}
+@media(max-width:800px){.bld{grid-template-columns:minmax(0,1fr)}}
+.fields{display:grid;gap:14px}
+.fields .row{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start}
+.fields .dot{width:2.2em;height:2.2em;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;margin-top:28px}
+.row:nth-child(1) .dot{background:var(--u);color:#fff}
+.row:nth-child(2) .dot{background:color-mix(in srgb,var(--u) 62%,var(--bg));color:#fff}
+.row:nth-child(3) .dot{background:color-mix(in srgb,var(--u) 32%,var(--bg))}
+.row:nth-child(4) .dot{background:color-mix(in srgb,var(--u) 14%,var(--bg))}
+.row:nth-child(5) .dot{border:2px solid var(--u)}
+.out{position:sticky;top:76px;border:2px solid var(--u);border-radius:12px;padding:18px 20px;background:var(--bg)}
+.out .lbl{font-size:14px;color:var(--mute)}
+.out .name{font:600 clamp(19px,2.4vw,24px)/1.3 ui-monospace,Menlo,monospace;margin:6px 0 4px;overflow-wrap:anywhere;min-height:1.3em}
+.out .len{font-size:13px;color:var(--mute)}
+.verdict{font:600 18px Inter,sans-serif;margin:14px 0 6px}
+.checks{list-style:none;padding:0;margin:0;font-size:15px}
+.checks li{padding:6px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1.6em minmax(0,1fr)}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.presets button{min-height:38px;font-size:14px;font-weight:500;border-color:var(--line);color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#copyName{min-height:40px;font-size:14px}
+</style>
+<section class="band" id="builder">
+ <div class="wrap">
+  <h2>Name builder: sagutin ang 5 tanong, buo na ang pangalan</h2>
+  <p class="sub">Para sa practice at para sa New Item Request. Ikaw ang bahala sa laman. Ang builder ang bahala sa format.</p>
+  <div class="tabs" role="tablist"><button role="tab" id="tabB" aria-selected="true" type="button">Gumawa ng pangalan</button><button role="tab" id="tabC" aria-selected="false" type="button">Suriin ang pangalan</button></div>
+  <div class="bld">
+   <div>
+    <div class="fields" id="paneB">
+     <div class="row"><span class="dot">1</span><div><label for="bN">Ano ito? (Noun)</label><input type="text" id="bN" list="nounList" autocomplete="off" placeholder="hal. Tape"><div class="hint">Pumili sa listahan na lalabas habang nagta-type.</div></div></div>
+     <div class="row"><span class="dot">2</span><div><label for="bM">Anong klase? (Modifier)</label><input type="text" id="bM" autocomplete="off" placeholder="hal. Electrical"></div></div>
+     <div class="row"><span class="dot">3</span><div><label for="bS">Gaano kalaki o kalakas? (Size)</label><input type="text" id="bS" autocomplete="off" placeholder="hal. 3/4 in · 9 W · 20 kg"><div class="hint">May space ang numero at unit. Gamitin ang in at ft, hindi " at '.</div></div></div>
+     <div class="row"><span class="dot">4</span><div><label for="bV">Anong kulay o material? (Variant)</label><input type="text" id="bV" autocomplete="off" placeholder="hal. Black"></div></div>
+     <div class="row"><span class="dot">5</span><div><label for="bB">Sinong gumawa? (Brand)</label><input type="text" id="bB" autocomplete="off" placeholder="hal. Armak"></div></div>
+     <div class="presets"><span class="hint" style="width:100%">Subukan ang halimbawa:</span><button type="button" data-p="0">Electrical tape</button><button type="button" data-p="1">LED bulb</button><button type="button" data-p="2">Ground beef</button><button type="button" data-p="3">Burahin lahat</button></div>
+    </div>
+    <div id="paneC" hidden>
+     <label for="nm">I-type o i-paste ang pangalan</label>
+     <input type="text" id="nm" autocomplete="off" spellcheck="false" value="Philip LED Bulb 9Watts Daylight E27">
+     <div class="presets"><span class="hint" style="width:100%">Subukan ang mga maling pangalan na ito:</span><button type="button" data-c="Philip LED Bulb 9Watts Daylight E27">Philip LED Bulb 9Watts…</button><button type="button" data-c="concrete nail 2'">concrete nail 2'</button><button type="button" data-c="PVC Pipe (Neltex)">PVC Pipe (Neltex)</button><button type="button" data-c="GROUND BEEF">GROUND BEEF</button></div>
+    </div>
+   </div>
+   <div class="out" aria-live="polite">
+    <div class="lbl">Ang pangalan</div>
+    <div class="name" id="oName"></div>
+    <div class="len" id="oLen"></div>
+    <div class="verdict" id="verd"></div>
+    <ul class="checks" id="chk"></ul>
+    <div class="bar"><button type="button" id="copyName">Kopyahin ang pangalan</button><span class="hint" id="copyMsg"></span></div>
+   </div>
+  </div>
+  <datalist id="nounList"></datalist>
+ </div>
+</section>
+
+<style>
+.cheat{border:2px solid var(--ink);border-radius:12px;background:var(--bg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1000px}
+.cheat>div{padding:18px 20px;border-right:1px solid var(--line)}
+.cheat>div:last-child{border:0}
+.cheat h3{font-family:Inter,sans-serif;font-size:15px;font-weight:700;letter-spacing:0;color:var(--u);margin-bottom:10px}
+.cheat ul{margin:0;padding:0;list-style:none;font-size:15px}
+.cheat li{padding:4px 0}
+.cheat .mono{font-size:14px}
+@media(max-width:800px){.cheat{grid-template-columns:minmax(0,1fr)}.cheat>div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="band alt" id="cheat">
+ <div class="wrap">
+  <h2>Cheat sheet: i-screenshot o i-print at idikit sa bodega</h2>
+  <div class="cheat">
+   <div><h3>Formula</h3><p class="mono" style="margin:0 0 8px"><b>Noun, Modifier, Size, Variant, Brand</b></p><p class="mono" style="margin:0 0 14px">Tape, Electrical, 3/4 in, Black, Armak</p><h3>SKU</h3><ul><li>Galing Zoho. Huwag gumawa.</li><li>Huwag baguhin.</li><li>Sa screen: <span class="mono">SKU-00219117</span></li></ul></div>
+   <div><h3>Bawal → Tama</h3><ul class="mono"><li><span class="no">2"</span> / <span class="no">2'</span> → <span class="ok">2 in</span> / <span class="ok">2 ft</span></li><li><span class="no">pcs, PCS</span> → <span class="ok">pc</span></li><li><span class="no">kilo, kgs</span> → <span class="ok">kg</span></li><li><span class="no">9Watts</span> → <span class="ok">9 W</span></li><li><span class="no">ALL CAPS</span> → <span class="ok">Title Case</span></li><li><span class="no">(Brand)</span> → <span class="ok">, Brand</span></li><li><span class="no">dobleng  space</span> → <span class="ok">isa lang</span></li></ul></div>
+   <div><h3>Bago gumawa ng item</h3><ul><li>1. I-search ang NOUN, hindi brand</li><li>2. Tingnan kung may katulad</li><li>3. Wala talaga? New Item Request</li><li>4. Purchasing ang gagawa sa Zoho</li></ul><h3 style="margin-top:14px">May tanong?</h3><ul><li>CMG Admin o Purchasing</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.start{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:22px;max-width:720px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-bottom:16px}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:12px;max-width:760px}
+.prog .t{font-weight:600;white-space:nowrap;font-size:15px}
+.prog .track{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.prog .fill{height:100%;background:var(--u);transition:width .25s}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;max-width:760px}
+.dots button{min-height:34px;min-width:34px;padding:0;font-size:13px;border-color:var(--line);color:var(--ink)}
+.dots button.a{background:color-mix(in srgb,var(--u) 18%,var(--bg));border-color:var(--u)}
+.dots button.cur{outline:2px solid var(--u);outline-offset:1px}
+.qc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:22px 24px;max-width:760px}
+.qc .num{font-size:14px;color:var(--u);font-weight:700}
+.qc h3{font-family:Inter,sans-serif;font-size:20px;font-weight:600;letter-spacing:0;line-height:1.35;margin:6px 0 16px}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-radius:8px;border:1.5px solid var(--line);cursor:pointer;font-size:16px;margin-bottom:8px;font-weight:400}
+.opt:hover{border-color:var(--u)}
+.opt input{margin-top:3px;width:20px;height:20px;accent-color:var(--u);flex:none}
+.opt:has(input:checked){border-color:var(--u);background:var(--soft)}
+.opt.right{border-color:var(--u);background:var(--soft)}
+.opt.wrong{border-color:var(--bad);background:var(--badsoft)}
+.qnav{display:flex;justify-content:space-between;gap:10px;margin-top:16px;max-width:760px;flex-wrap:wrap}
+#msg{font-size:15px;color:var(--bad);margin-top:10px;min-height:1.4em}
+.why{font-size:15px;margin-top:6px;padding:10px 12px;border-radius:8px;background:var(--soft)}
+.res{background:var(--bg);border:2px solid var(--u);border-radius:12px;padding:22px 24px;margin-bottom:22px;max-width:760px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center}
+.res.fail{border-color:var(--bad)}
+.score{font:500 clamp(54px,8vw,76px)/1 Spectral,serif;white-space:nowrap}
+.res .v{font:700 20px Inter,sans-serif;color:var(--u)}
+.res.fail .v{color:var(--bad)}
+.res p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.rev .qc{margin-bottom:12px}
+@media(max-width:520px){.res{grid-template-columns:minmax(0,1fr)}.qc{padding:18px 16px}}
+</style>
+<section class="band" id="exam">
+ <div class="wrap">
+  <h2>Exam: Item Naming Convention</h2>
+  <p class="sub">20 tanong, isa-isa. Kailangan ng <b>16 na tama</b> para pumasa. Pwede kang bumalik sa naunang tanong bago mag-submit.</p>
+  <div id="exStart" class="start">
+   <div class="who">
+    <div><label for="exName">Pangalan</label><input type="text" id="exName" autocomplete="name" placeholder="Juan Dela Cruz"></div>
+    <div><label for="exBU">Business unit</label><select id="exBU"><option value="">Pumili</option><option>Smartfuels</option><option>Neo Bros Ventures</option><option>U Hotels Makati</option><option>Toilena Hotel</option><option>Exelhaul Logistics</option><option>Pan Pacific</option><option>La Ferme Organique</option><option>BRDC Head Office</option></select></div>
+   </div>
+   <button class="pri" id="begin" type="button">Simulan ang exam</button>
+  </div>
+  <div id="exRun" hidden>
+   <div class="prog"><span class="t" id="pT"></span><div class="track"><div class="fill" id="pF"></div></div></div>
+   <div class="dots" id="dots" aria-label="Lumipat sa tanong"></div>
+   <div id="qBox"></div>
+   <div class="qnav"><button id="prev" type="button">← Bumalik</button><button class="pri" id="next" type="button">Susunod →</button></div>
+  </div>
+  <div id="msg" aria-live="polite"></div>
+  <div id="exDone" hidden>
+   <div id="result"></div>
+   <div class="bar" style="margin-bottom:24px"><button class="pri" id="copy" type="button">Kopyahin ang resulta</button><button id="retake" type="button">Ulitin ang exam</button></div>
+   <h3>Ang iyong mga sagot</h3>
+   <div class="rev" id="rev"></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band alt" style="font-size:14px;color:var(--mute)">
+ <div class="wrap">Ang Noun list, Unit list at Category list ay controlled. Hindi pwedeng dagdagan nang walang approval ng CMG Admin. Para sa tanong o New Item Request, lapitan ang <b>CMG Admin</b> o <b>Purchasing</b>. Ang opisyal na memo ay nasa Zoho WorkDrive.</div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+
+/* glossary */
+const GL=[['Item','gamit o serbisyo','Anumang binibili o ginagamit natin: tape, bigas, repair ng aircon.'],['Noun','unang salita','Ang pangunahing tawag sa gamit. Tape, Pipe, Bulb, Beef. Dapat galing sa approved list.'],['Modifier','pang-describe','Anong klase ng noun? Electrical na tape. PVC na pipe. Ground na beef.'],['Unit (UOM)','paano binibilang','Piraso (pc), kilo (kg), galon (gal), rolyo (roll), kahon (box).'],['SKU','ID number ng item','Automatic galing Zoho Books. Hindi mo ito ginagawa o binabago.'],['Item type','saan napupunta','Stock (sa bodega), Non-Stock (diretso sa gagamit), o Service (trabaho).'],['Category','grupo ng item','Para ma-filter at ma-report. Hal. Electrical Parts, Food – Produce.'],['Description','detalye','Dito ilalagay ang mahabang paliwanag, hindi sa pangalan.']];
+$('glL').innerHTML=GL.map(([t,s,d])=>`<div><b>${esc(t)}</b><i>${esc(s)}</i><p>${esc(d)}</p></div>`).join('');
+
+/* rules */
+const RULES=[['Noun muna, brand sa dulo','Para magkakasama ang magkaparehong gamit sa listahan.','Armak Electrical Tape','Tape, Electrical, Armak'],['Kuwit at isang space sa pagitan ng parte','Ito ang naghihiwalay sa limang parte.','Tape Electrical 3/4 in','Tape, Electrical, 3/4 in'],['Title Case: malaki ang unang letra','Bawal ang ALL CAPS at all small. Pero malaki ang acronym gaya ng LED, PVC.','GROUND BEEF · led bulb','Beef, Ground · Bulb, LED'],['Isulat ang in at ft','Ang " at \' ay madaling magkamali. 2" ay pulgada, 2\' ay talampakan.','Nail, Concrete 2"','Nail, Concrete, 2 in'],['May space ang numero at unit','Para malinaw at pare-pareho ang search.','9Watts · 20lbs','9 W · 20 lb'],['Dimensions: x na may space','Lapad x taas x haba, may space sa paligid ng x.','6mmx1-1/2x6m','1-1/2 x 1-1/2 x 6 m, 6 mm thk'],['Walang parenthesis o gitling','Ang brand ay huling parte lang, may kuwit.','PVC Pipe (Neltex) · Paint - Boysen','Pipe, PVC, …, Neltex'],['Hanggang 80 characters lang','Ang detalye gaya ng room number ay sa Description.','Aircon Repair- Wall Mounted Rm 402 (replacement of fan blower…)','Repair Service, Aircon Wall-Mounted']];
+$('rulesL').innerHTML=RULES.map(([t,w,b,g],i)=>`<div class="card"><h3><span>${i+1}</span>${esc(t)}</h3><p>${esc(w)}</p><div class="mt"><span class="l no">✗ Mali</span><span class="mono no">${esc(b)}</span><span class="l ok">✓ Tama</span><span class="mono ok">${esc(g)}</span></div></div>`).join('');
+
+/* units */
+const PAIR=[['Piraso','pc'],['Kilo','kg'],['Gramo','g'],['Litro','L'],['Galon','gal'],['Metro','m'],['Rolyo','roll'],['Kahon','box'],['Pakete','pack'],['Sako','sack'],['Bote','bottle'],['Lata','can'],['Pares','pair'],['Dosena','dozen'],['Set','set'],['Kubiko metro (buhangin, semento)','cu.m'],['Serbisyo o trabaho','lot'],['Byahe (hauling)','trip']];
+$('pairL').innerHTML=PAIR.map(([k,v])=>`<div class="pair"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
+const UOM=[['Bilang','pc · set · pair · dozen'],['Lalagyan','box · pack · bag · sack · can · bottle · tube · pail · drum · tank · cylinder · tray · ream'],['Timbang','kg · g'],['Volume','L · mL · gal'],['Haba','m · cm · mm · ft · roll'],['Area / volume','sq.m · cu.m · sheet'],['Serbisyo lang','lot · trip']];
+$('uomT').innerHTML=UOM.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="mono">${esc(v)}</td></tr>`).join('');
+
+/* categories */
+const CAT=[['Maintenance at Technical','Chemicals & Lubricants · Construction Materials · Electrical Parts · Fasteners & Hardware · Filters · Fuel System Parts · HVAC Parts · Hoses & Fittings · Plumbing Parts · PPE & Safety · Seals & Gaskets · Signage & Printing · Tools & Equipment'],['Hotel at F&B','Food – Meat & Poultry · Food – Produce · Food – Dry Goods · Food – Dairy · Beverage · Kitchen Smallwares · Packaging & Disposables · Guest Amenities · Linen & Textiles · Cleaning & Janitorial'],['Iba pa','Office Supplies · Services & Contracted Works · Other']];
+$('catL').innerHTML=CAT.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.split(' · ').map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+/* nouns */
+const NG=[['Plumbing','Pipe · Elbow · Tee · Coupling · Reducer · Bushing · Valve · Faucet · Fitting · Clamp · Hose · Nipple · Flange · Trap'],['Electrical','Wire · Cable · Bulb · Floodlight · Breaker · Outlet · Switch · Panel Board · Conduit · Ballast · Transformer · Receptacle · Terminal'],['Construction','Bar · Plate · Sheet · Purlin · Wide Flange · Angle Bar · Tubular · Rebar · Hollow Block · Cement · Sand · Gravel · Roof Sheet · Lumber · Plywood'],['Fasteners','Screw · Bolt · Nut · Washer · Nail · Rivet · Anchor · Hinge'],['Paints & Chemicals','Paint · Primer · Thinner · Sealant · Solvent Cement · Epoxy · Adhesive · Lubricant · Grease · Oil'],['Fire & Safety','Extinguisher · Extinguisher Refill · Fire Alarm Bell · Detector · Sprinkler · Glove · Helmet · Vest · Boots · Goggles · Mask'],['Fuel System','Dispenser Part · Nozzle · Filter · Gauge · Probe · Submersible Pump · Swivel · Breakaway'],['Signage','Sticker · Tarpaulin · Signage · Panel · Decal'],['Tools','Trowel · Shovel · Hammer · Wrench · Pliers · Drill Bit · Grinder Disc · Ladder'],['Gas','Oxygen · Acetylene · LPG · Refrigerant'],['Meat & Poultry','Chicken · Pork · Beef · Fish · Seafood · Processed Meat'],['Produce','Vegetable · Fruit · Herb'],['Dry Goods','Rice · Flour · Sugar · Salt · Spice · Sauce · Noodle · Canned Good · Powder'],['Dairy','Milk · Cheese · Cream · Butter · Egg'],['Beverage','Coffee · Tea · Juice · Softdrink · Water · Liquor · Beer'],['Packaging','Cup · Lid · Container · Box · Bag · Wrap · Straw · Tray · Paper'],['Housekeeping','Detergent · Sanitizer · Disinfectant · Scrub Pad · Mop · Broom · Trash Bag · Tissue'],['Guest Supplies','Amenity · Linen · Towel · Bedsheet · Pillow · Hanger · Slipper'],['Services','Repair Service · Installation Service · Hauling Service · Rental · Mobilization Charge']];
+const NL=NG.flatMap(([g,l])=>l.split(' · ').map(n=>[n,g]));
+const NOUNS=[...new Set(NL.map(x=>x[0]))].sort((a,b)=>b.length-a.length);
+$('nounList').innerHTML=[...NOUNS].sort().map(n=>`<option value="${esc(n)}">`).join('');
+function nfind(){
+ const q=$('nq').value.trim().toLowerCase();
+ const hit=q?NL.filter(([n,g])=>n.toLowerCase().includes(q)||g.toLowerCase().includes(q)):NL;
+ const hl=n=>{if(!q)return esc(n);const i=n.toLowerCase().indexOf(q);return i<0?esc(n):esc(n.slice(0,i))+'<mark>'+esc(n.slice(i,i+q.length))+'</mark>'+esc(n.slice(i+q.length))};
+ $('nCount').textContent=q?`${hit.length} na lumabas para sa "${$('nq').value.trim()}"`:`Lahat ng ${NL.length} approved nouns`;
+ $('nres').innerHTML=hit.map(([n,g])=>`<span>${hl(n)}<small>${esc(g)}</small></span>`).join('');
+}
+$('nq').addEventListener('input',nfind);nfind();
+
+/* examples */
+const EX=[['Armak Electrical Tape 3/4 Black','Tape, Electrical, 3/4 in, Black, Armak','roll','Stock'],['PVC Pipe 1/2x10 (20mm) orange (Neltex)','Pipe, PVC, 20 mm x 10 ft, Orange, Neltex','pc','Stock'],['Philip LED Bulb 9Watts Daylight E27','Bulb, LED, 9 W, E27 Daylight, Philips','pc','Stock'],['Angle bar 6mmx1-1/2x1-1/2x6m','Angle Bar, 1-1/2 x 1-1/2 x 6 m, 6 mm thk','pc','Stock'],['Deformed bar 10mm grade#33','Rebar, Deformed, 10 mm, Grade 33','pc','Stock'],['Fire Extinguisher Dry Chemical 20lbs refill','Extinguisher Refill, Dry Chemical, 20 lb','pc','Stock'],['Readymix Concrete 4000PSI G1  14 days','Cement, Ready-Mix, 4000 psi, G1 14-Day','cu.m','Non-Stock'],['washed sand','Sand, Washed','cu.m','Non-Stock'],['Traffic Paint Yellow Gallon - Boysen','Paint, Traffic, 1 gal, Yellow, Boysen','gal','Stock'],['Mobilization/ Demobilization','Mobilization Charge','lot','Service'],['GROUND BEEF','Beef, Ground','kg','Stock'],['PORK BELLIES (slab)','Pork, Belly Slab','kg','Stock'],['Onion Red / Onion-Red / Onion red','Vegetable, Onion Red (isa lang)','kg','Stock'],['LED Candle Bulb Filament Asahi E27 4watts ww','Bulb, LED Candle Filament, 4 W, E27 Warm White, Asahi','pc','Stock'],['Vinyl Gloves 100 pc/box','Glove, Vinyl, Large','box','Stock'],['Aircon Repair- Wall Mounted Rm 402 (replacement of fan blower and alignment)','Repair Service, Aircon Wall-Mounted','lot','Service']];
+$('exT').innerHTML=EX.map(([a,b,u,t])=>`<tr><td class="mono no">${esc(a)}</td><td class="mono ok"><b>${esc(b)}</b></td><td class="mono">${esc(u)}</td><td>${esc(t)}</td></tr>`).join('');
+
+/* checker */
+const ACR=/^(LED|PVC|LPG|GI|MS|HDPE|PPR|AC|DC|PPE|SF|SH|FSC|UTP|THHN|AVR|CCTV|USB|E27|E14|PSI|G1|A4|AAA|AA|PE|PET|RJ45)$/;
+const UNITW=/^(in|ft|mm|cm|m|g|kg|mL|L|gal|thk|dia|galv|s\/s|x|psi|lb|and|with|of|W|V|A|Hz)$/;
+function check(n){
+ const r=[],add=(ok,t,fix)=>r.push([ok,t,fix]);
+ const noun=NOUNS.find(x=>n.startsWith(x+',')||n===x);
+ add(!!noun,noun?`Nagsisimula sa approved noun: ${noun}`:'Nagsisimula sa approved noun',noun?'':'Gawing unang salita ang noun, hal. "Tape,"');
+ add(/, \S/.test(n)||(noun&&n===noun),'May kuwit at space sa pagitan ng parte','Paghiwalayin gamit ang ", "');
+ add(!/["'”″′’]/.test(n),'Walang " o \'','Palitan ng in o ft');
+ add(!/ {2,}/.test(n)&&n===n.trim(),'Walang sobrang space','Isang space lang, walang space sa dulo');
+ add(!/\d(W|V|A|Hz|kg|g|L|mL|mm|cm|m|in|ft|lb|lbs|gal|watts?|psi)\b/i.test(n),'May space ang numero at unit','Isulat na 9 W, hindi 9W');
+ add(!/\b(pcs|pc\/s|kilos?|kgs|watts|lbs|gals|liters?|mtrs|meters)\b/i.test(n),'Walang bawal na unit','Palitan: pcs→pc, kilo→kg, watts→W, lbs→lb');
+ add(!/[()]/.test(n)&&!/ - /.test(n),'Walang parenthesis o gitling','Ilagay ang brand sa dulo na may kuwit');
+ const words=n.split(/[\s,]+/).filter(w=>/[a-z]/i.test(w));
+ const caps=words.filter(w=>w.length>2&&w===w.toUpperCase()&&/[A-Z]/.test(w)&&!ACR.test(w));
+ const low=words.filter(w=>/^[a-z]/.test(w)&&!UNITW.test(w));
+ add(!caps.length&&!low.length,'Title Case ang mga salita',caps.length?`Hindi ALL CAPS: ${caps.slice(0,3).join(', ')}`:`Lakihan ang unang letra: ${low.slice(0,3).join(', ')}`);
+ add(n.length<=80,'Hanggang 80 characters','Ilipat ang detalye sa Description');
+ return r;
+}
+let mode='b';
+const bIds=['bN','bM','bS','bV','bB'];
+const PRE=[['Tape','Electrical','3/4 in','Black','Armak'],['Bulb','LED','9 W','E27 Daylight','Philips'],['Beef','Ground','','',''],['','','','','']];
+function curName(){return mode==='b'?bIds.map(i=>$(i).value.trim()).filter(Boolean).join(', '):$('nm').value}
+function run(){
+ const n=curName();
+ $('oName').textContent=n||'—';
+ $('oLen').textContent=`${n.length} / 80 characters`;
+ if(!n.trim()){$('verd').textContent='Sagutin ang mga tanong sa kaliwa.';$('verd').className='verdict';$('chk').innerHTML='';return}
+ const r=check(n),bad=r.filter(x=>!x[0]).length;
+ $('verd').textContent=bad?`${bad} kailangang ayusin`:'Tama ang format ✓';
+ $('verd').className='verdict '+(bad?'no':'ok');
+ $('chk').innerHTML=r.map(([ok,t,f])=>`<li><span class="${ok?'ok':'no'}">${ok?'✓':'✗'}</span><span>${esc(t)}${!ok&&f?`<br><span class="hint">${esc(f)}</span>`:''}</span></li>`).join('');
+}
+bIds.forEach(i=>$(i).addEventListener('input',run));
+$('nm').addEventListener('input',run);
+$('paneB').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;PRE[b.dataset.p].forEach((v,k)=>$(bIds[k]).value=v);run()});
+$('paneC').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;$('nm').value=b.dataset.c;run()});
+function setMode(m){mode=m;$('tabB').setAttribute('aria-selected',m==='b');$('tabC').setAttribute('aria-selected',m==='c');$('paneB').hidden=m!=='b';$('paneC').hidden=m!=='c';run()}
+$('tabB').addEventListener('click',()=>setMode('b'));$('tabC').addEventListener('click',()=>setMode('c'));
+PRE[0].forEach((v,k)=>$(bIds[k]).value=v);run();
+$('copyName').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(curName());$('copyMsg').textContent='Nakopya.'}catch(e){$('copyMsg').textContent='Hindi makopya dito. I-type na lang.'}});
+
+/* exam */
+const Q=[
+['Ano ang tamang pagkakasunod-sunod ng parte ng pangalan?',['Noun, Modifier, Size, Variant, Brand','Brand, Noun, Modifier, Size, Variant','Modifier, Noun, Brand, Size, Variant','Noun, Brand, Size, Modifier, Variant'],'Laging noun ang una para magkakasama ang magkaparehong gamit. Brand ang huli.'],
+['Ano ang tamang pangalan ng "Armak Electrical Tape 3/4 Black"?',['Tape, Electrical, 3/4 in, Black, Armak','Armak, Tape, Electrical, 3/4 in, Black','Electrical Tape, 3/4", Black (Armak)','TAPE, ELECTRICAL, 3/4 IN, BLACK, ARMAK'],'Noun (Tape), klase (Electrical), sukat (3/4 in), kulay (Black), brand sa dulo (Armak).'],
+['Nag-order ng "concrete nail 2\'". Ano ang problema?',['Ang \' ay talampakan, kaya 2 talampakang pako ang na-order. Dapat: Nail, Concrete, 2 in','Wala, pareho lang ang \' at "','Kulang lang ng brand','Dapat naka-ALL CAPS'],'\' = talampakan, " = pulgada. Bawal pareho. Isulat ang in o ft.'],
+['Sino ang gumagawa ng SKU ng item?',['Automatic galing sa Zoho Books','Ang warehouse staff, gamit ang code gaya ng ELE-001','Ang supplier','Ang station supervisor'],'Huwag gumawa at huwag baguhin ang SKU. Ito ang nag-uugnay ng FuelOps sa Zoho Books.'],
+['Ang Zoho ID ay 2306796000000219117. Ano ang makikita sa screen?',['SKU-00219117','SKU-2306796','SKU-219117','ZB-0000219117'],'Huling 8 numero ang ipinapakita: SKU-00219117.'],
+['Ano ang tamang unit para sa piraso?',['pc','pcs','PCS','pc/s'],'Maliit na letra at isahan lagi: pc.'],
+['Alin ang HINDI pwedeng unit?',['kilo','kg','gal','cu.m'],'Bawal ang kilo, kilos at kgs. Gamitin ang kg.'],
+['Ano ang item type at unit ng "Mobilization Charge"?',['Service, lot','Stock, pc','Non-Stock, trip','Stock, lot'],'Serbisyo ito, walang hawak na gamit. Kapag Stock, mali ang bilang sa bodega.'],
+['Ano ang tamang pangalan, unit at item type ng "washed sand"?',['Sand, Washed · cu.m · Non-Stock','Washed Sand · kg · Stock','SAND WASHED · sack · Stock','Sand (Washed) · cu.m · Service'],'Noun muna (Sand), Title Case, cu.m, at Non-Stock dahil diretso sa site.'],
+['Alin dito ang TAMA ang format?',['Bulb, LED, 9 W, E27 Daylight, Philips','Bulb, LED, 9W, E27 Daylight, Philips','Bulb, led, 9 W, E27 Daylight, Philips','Philips LED Bulb 9 Watts E27'],'Kailangan ng space sa 9 W, at malaki ang acronym na LED.'],
+['Hindi mo makita ang electrical tape sa system. Ano ang unang gagawin?',['I-search ang "Tape" at tingnan lahat ng lalabas','Gumawa agad ng bagong item','I-search ang "Armak"','Gamitin ang Category na Other'],'Mag-search gamit ang noun, hindi brand. Ang paggawa ng item dahil hindi nahanap ang dahilan ng mga doble.'],
+['Sino ang gagawa ng bagong item sa Zoho Books?',['Purchasing o CMG Admin, matapos ang New Item Request','Kahit sinong may access sa FuelOps','Ang nag-request mismo','Accounting, kahit walang request'],'Mag-file ka ng request. Purchasing o CMG Admin ang gagawa.'],
+['Paano pangalanan ang "Aircon Repair- Wall Mounted Rm 402 (replacement of fan blower and alignment)"?',['Repair Service, Aircon Wall-Mounted, at ilagay ang detalye sa Description','Aircon Repair Wall Mounted Rm 402 Fan Blower','Repair, Aircon, Rm 402, (fan blower)','Iwan na lang dahil service ito'],'Hanggang 80 characters ang pangalan. Ang room number at detalye ay sa Description.'],
+['Ano ang tamang pangalan at unit ng "GROUND BEEF"?',['Beef, Ground · kg','GROUND BEEF · kg','Ground Beef · pcs','Beef Ground · kilo'],'Title Case, noun muna, may kuwit, at kg ang unit.'],
+['May "Onion Red", "Onion-Red" at "Onion red" sa system. Ano ang tama?',['Isang item lang: Vegetable, Onion Red','Panatilihin ang tatlo','Gawing ONION RED lahat','Burahin ang tatlo at gumawa ng bago'],'Iisang sibuyas, iisang item. Pagsasamahin ito sa Zoho Books.'],
+['Kailan pwedeng gamitin ang Category na "Other"?',['Pang-emergency lang, at ire-review ito','Kapag hindi sigurado','Sa lahat ng service','Pwede ring blangko na lang'],'Hindi permanenteng sagot ang Other. Bawal din ang blangko.'],
+['Saan ilalagay ang brand na Neltex sa "PVC Pipe (Neltex)"?',['Sa dulo, walang parenthesis: Pipe, PVC, …, Neltex','Sa unahan: Neltex, Pipe, PVC','Sa loob ng parenthesis gaya ng dati','Hindi isinasama ang brand'],'Brand ang huling parte. Walang parenthesis at walang gitling.'],
+['Gaano kahaba ang pinakamahabang pangalan na pwede?',['80 characters','50 characters','120 characters','Walang limit'],'Hanggang 80 characters. Ang sobra ay sa Description.'],
+['Ano ang tamang format ng "Angle bar 6mmx1-1/2x1-1/2x6m"?',['Angle Bar, 1-1/2 x 1-1/2 x 6 m, 6 mm thk','Angle bar 6mm x 1-1/2" x 1-1/2" x 6m','ANGLE BAR, 6MMX1-1/2X1-1/2X6M','Angle Bar (6mm) 1-1/2x1-1/2x6m'],'May space sa paligid ng x, may space bago ang unit, at thk para sa kapal.'],
+['Pwede bang gamitin ang unit na "lot" sa tape na nasa bodega?',['Hindi. Ang lot at trip ay para sa serbisyo lang','Oo, kahit anong item','Oo, kung marami ang binili','Oo, kung walang ibang unit'],'Ang tape ay roll. Ang lot at trip ay pang-serbisyo lang.']
+];
+let order=[],ans={},idx=0,seed=Date.now()%100000,last='';
+function shuffle(s){let x=s||7;const R=()=>(x=x*16807%2147483647)/2147483647;order=Q.map(q=>q[1].map((_,j)=>j).sort(()=>R()-.5))}
+const save=()=>{try{localStorage.setItem('zinExam2',JSON.stringify({seed,ans,idx,name:$('exName').value,bu:$('exBU').value}))}catch(e){}};
+try{const s=JSON.parse(localStorage.getItem('zinExam2')||'null');if(s){seed=s.seed;ans=s.ans||{};idx=s.idx||0;$('exName').value=s.name||'';$('exBU').value=s.bu||''}}catch(e){}
+shuffle(seed);
+function show(){
+ const q=Q[idx],n=Object.keys(ans).length;
+ $('pT').textContent=`${n} / ${Q.length} nasagot`;
+ $('pF').style.width=(n/Q.length*100)+'%';
+ $('dots').innerHTML=Q.map((_,i)=>`<button type="button" data-i="${i}" class="${ans[i]!==undefined?'a':''} ${i===idx?'cur':''}" aria-label="Tanong ${i+1}">${i+1}</button>`).join('');
+ $('qBox').innerHTML=`<div class="qc"><div class="num">Tanong ${idx+1} sa ${Q.length}</div><h3>${esc(q[0])}</h3>${order[idx].map(j=>`<label class="opt" for="o${j}"><input type="radio" name="cur" id="o${j}" value="${j}"${ans[idx]===j?' checked':''}><span>${esc(q[1][j])}</span></label>`).join('')}</div>`;
+ $('prev').disabled=idx===0;
+ $('next').textContent=idx===Q.length-1?'I-submit ang exam':'Susunod →';
+ $('msg').textContent='';
+}
+$('begin').addEventListener('click',()=>{
+ if(!$('exName').value.trim()){$('msg').textContent='Ilagay muna ang iyong pangalan.';$('exName').focus();return}
+ $('msg').textContent='';$('exStart').hidden=true;$('exRun').hidden=false;save();show();
+});
+$('qBox').addEventListener('change',e=>{if(e.target.name==='cur'){ans[idx]=+e.target.value;save();const n=Object.keys(ans).length;$('pT').textContent=`${n} / ${Q.length} nasagot`;$('pF').style.width=(n/Q.length*100)+'%';$('dots').children[idx].classList.add('a')}});
+$('dots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;idx=+b.dataset.i;save();show()});
+$('prev').addEventListener('click',()=>{if(idx>0){idx--;save();show()}});
+$('next').addEventListener('click',()=>{
+ if(ans[idx]===undefined){$('msg').textContent='Pumili muna ng sagot.';return}
+ if(idx<Q.length-1){idx++;save();show();$('exRun').scrollIntoView({behavior:'smooth',block:'start'});return}
+ const miss=Q.map((_,i)=>i).filter(i=>ans[i]===undefined);
+ if(miss.length){$('msg').textContent=`May ${miss.length} pang hindi nasasagot: Blg. ${miss.map(i=>i+1).join(', ')}. I-click ang numero sa itaas.`;return}
+ finish();
+});
+function finish(){
+ let score=0;
+ const rev=Q.map((q,i)=>{const ok=ans[i]===0;if(ok)score++;return `<div class="qc"><div class="num">Tanong ${i+1} · <span class="${ok?'ok':'no'}">${ok?'✓ Tama':'✗ Mali'}</span></div><h3>${esc(q[0])}</h3>${order[i].map(j=>`<div class="opt ${j===0?'right':j===ans[i]?'wrong':''}"><span>${j===0?'✓':j===ans[i]?'✗':'·'}</span><span>${esc(q[1][j])}${j===ans[i]&&j!==0?' <b>(sagot mo)</b>':''}</span></div>`).join('')}<div class="why">${esc(q[2])}</div></div>`}).join('');
+ const pct=Math.round(score/Q.length*100),pass=score>=16;
+ const d=new Date().toLocaleDateString('en-PH',{year:'numeric',month:'long',day:'numeric'});
+ const nm=$('exName').value.trim(),bu=$('exBU').value||'—';
+ const wrong=Q.map((_,i)=>i).filter(i=>ans[i]!==0).map(i=>i+1);
+ last=`Item Naming Convention Exam\nPangalan: ${nm}\nBusiness unit: ${bu}\nIskor: ${score}/${Q.length} (${pct}%) — ${pass?'PASADO':'HINDI PUMASA'}\nMaling sagot: ${wrong.length?'Blg. '+wrong.join(', '):'wala'}\nPetsa: ${d}`;
+ $('result').innerHTML=`<div class="res ${pass?'':'fail'}"><div class="score">${score}/${Q.length}</div><div><div class="v">${pass?'Pasado! ':'Hindi pa pumasa · '}${pct}%</div><p>${esc(nm)} · ${esc(bu)} · ${esc(d)}</p><p>${pass?'I-click ang "Kopyahin ang resulta" at ipadala sa iyong supervisor.':'Kailangan ng 16 na tama. Basahin ang paliwanag sa ibaba, pagkatapos ay ulitin.'}</p></div></div>`;
+ $('rev').innerHTML=rev;
+ $('exRun').hidden=true;$('exDone').hidden=false;
+ $('exDone').scrollIntoView({behavior:'smooth',block:'start'});
+ try{localStorage.removeItem('zinExam2')}catch(e){}
+}
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(last);$('msg').style.color='var(--u)';$('msg').textContent='Nakopya. I-paste sa email o chat sa supervisor.'}catch(e){$('msg').style.color='';$('msg').textContent='Hindi makopya dito. I-screenshot na lang ang resulta.'}});
+$('retake').addEventListener('click',()=>{ans={};idx=0;seed=Date.now()%100000;shuffle(seed);$('exDone').hidden=true;$('exRun').hidden=false;$('msg').textContent='';$('msg').style.color='';save();show();$('exRun').scrollIntoView({behavior:'smooth'})});
+if(Object.keys(ans).length&&$('exName').value.trim()){$('exStart').hidden=true;$('exRun').hidden=false;show()}
+}
+</script>
+</body>
+</html>
